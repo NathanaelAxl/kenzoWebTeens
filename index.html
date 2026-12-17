@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">THE FINAL WHISTLE</div>
+
+        <nav class="nav-links">
+          <a href="#news" class="nav-item">NEWS</a>
+          <a href="#about" class="nav-item">ABOUT</a>
+          <a href="#gallery" class="nav-item">GALLERY</a>  
+        </nav>
+
+    </header>
+    <main class="main-container">
+        <!-- Featured / Hero Article -->
+        <section class="hero-banner">
+            <div class="hero-overlay">
+                <span class="badge">FEATURED STORY</span>
+                <h1 id="story-title" class="hero-title">LAMINE YAMAL: The<br>RISE of Barcelona &<br>Spain's Wonderkid</h1>
+                <p id="story-description" class="hero-description">
+                    Discover the extraordinary journey, statistics, and major career milestones of the teenage sensation taking the football world by storm.
+                </p>
+                <div id="story-meta" class="hero-meta">By Guillem Balague | September 25, 2025</div>
+                <a href="https://www.bbc.com/sport/football/articles/c0m4x1274kmo" target="_blank" rel="noopener noreferrer" class="read-btn">READ ARTICLE</a>
+            </div>
+        </section>
+
+        <!-- Clickable News Sidebar -->
+         <aside class="sidebar">
+            <h3 class="widget-title">MORE STORIES</h3>
+
+            <div class="sidebar-news-list">
+
+                <!-- Card 1: Original Featured Story -->
+                 <div class="news-card active"
+                    data-title="LAMINE YAMAL: The Rise of Barcelona & Spain's Wonderkid"
+                    data-description="Discover the extraordinary journey, statistics, and major career milestones of the teenage sensation taking the football world by storm."
+                    data-meta="By Guillem Balague | September 25, 2025"
+                    data-image="./src/lamine-trofeu-kopa.jpg"
+                    data-link="https://www.bbc.com/sport/football/articles/c0m4x1274kmo">
+                    <img src="./src/lamine-trofeu-kopa.jpg" alt="Lamine Yamal">
+                    <div class="news-card-info">
+                        <h4>Lamine Yamal: The Rise of Barcelona &amp; Spain's Wonderkid</h4>
+                        <span>September 25, 2025</span>
+                    </div>
+                 </div>
+                 
+                <div class="news-card"
+                    data-title="Yamal Sidelines Until 2027 With Right Hamstring Injury" 
+                    data-description="FC Barcelona confirmed the 19-year-old winget suffered a minor tear to his right biceps femoris during the 2-1 victory over Atletico Madrid, ruling him out until January" 
+                    data-meta="by Elizabeth Botcherby | Dec 3, 2026"
+                    data-image="./src/lamine-yamal-ham.jpg"
+                    data-link="https://www.bbc.com/sport/football/articles/c5y4jg8dymdko">
+                    <img src="./src/lamine-yamal-ham.jpg" alt="News 1">
+                    <div class="news-card-info">
+                        <h4>Yamal Sidelined Until 2027 With Right Hamstring Injury</h4>
+                        <span>Dec 3, 2026</span>
+                    </div>
+                </div>
+                
+                <div class="news-card" 
+                    data-title="Lamine Yamal Shines in 5-1 out Over Deportivo" 
+                    data-description="The Barcelona number 10 delivered a masterclass at the Riazor, scoring once and providing two assists to extend Barca\'s lead at the top of LaLiga" 
+                    data-meta="by Emily Salley | Nov 29, 2026"
+                    data-image="./src/lamine-5-1.jpg"
+                    data-link="https://www.bbc.com/sport/football/live/cm5y1p6pyxv0t">
+                    <img src="./src/lamine-5-1.jpg" alt="News 2">
+                    <div class="news-card-info">
+                        <h4>Lamine Yamal Shines in 5-1 Rout Over Deportivo</h4>
+                        <span>Nov 29, 2026</span>
+                    </div>
+                </div>
+
+                <div class="news-card"
+                    data-title="Yamal Reaches 64 Goal Contributions in 170 Games"
+                    data-description="Before his December setback, the teenager tallied 64 goals across all competitions for Barcelona during a blistering 2026-27 campaign"
+                    data-meta="by Martina Mincheva | Dec 1, 2026"
+                    data-image="./src/Lamine-Yamal-Spain.jpg"
+                    data-link="https://ohmyfootball.com/news/3874/lamine-yamal-goals-for-barcelona-63-in-169-games-dec-2026">
+                    <img src="./src/Lamine-Yamal-Spain.jpg" alt="News 3">
+                    <div class="news-card-info">
+                        <h4>Yamal Reaches 64 Goal Contributions in 17 Games</h4>
+                        <span>Dec 1, 2026</span>
+                    </div>
+                </div>
+
+            </div>
+         </aside>
+
+        <!-- 3-Column Content Grid -->
+         <section class="content-grid">
+            <!-- Column 1 -->
+             <article class="grid-card">
+                <h2 class="grid-header">LATEST NEWS</h2>
+                <div class="card-image-wrapper">
+                    <img src="./src/lamine-yamal-ball-on-door.jpg" alt="Lamine Yamal">
+                </div>
+                <span class="card-category">Latest Image</span>
+                <h3 class="card-title">Yamal Nominated for Ballon d'Or 2026</h3>
+             </article>
+
+             <!-- Column 2 -->
+              <article class="grid-card">
+                <h2 class="grid-header">MATCH ANALYSIS</h2>
+                <div class="card-image-wrapper">
+                    <img src="./src/lamine-yamal-el-clasico.jpg" alt="El Clásico">
+                </div>
+                <span class="card-category">Match Analysis</span>
+                <h3 class="card-title">How Yamal Decided El Clásico</h3>
+              </article>
+
+              <!-- Column 3 -->
+               <article class="grid-card">
+                <h2 class="grid-header">PROFILES</h2>
+                <div class="card-image-wrapper">
+                    <img src="./src/lamine-yamal-world-cup.jpg" alt="La Masia">
+                </div>
+                <span class="card-category">Latest Image</span>
+                <h3 id="news" class="card-title">La Masia to Legends: Young Talents</h3>
+               </article>
+         </section>
+         <!-- SECTION 1: NEWS -->
+          <section class="page-section">
+            <h2 class="section-title">LATEST NEWS</h2>
+            <div class="news-list">
+                <article class="news-item">
+                    <div class="news-image">
+                        <img src="./src/lamine-yamal-trio.jpg" alt="News Image">
+                    </div>
+                    <div class="news-content">
+                        <span class="category-tag">Breaking News</span>
+                        <h3>Yamal Leads Spain to Victory in Nations League Opener</h3>
+                        <p>A dazzling display on the right wing saw Lamine Yamal score one and assist two as Spain secure a crucial three goals.</p>
+                        <span class="news-date">Nov 23, 2026</span>
+                    </div>
+                </article>
+                
+                <article id= "about" class="news-item">
+                    <div class="news-image">
+                        <img src="./src/laime-yamal-news.jpg" alt="News Image">
+                    </div>
+                    <div class="news-content">
+                        <span class="category-tag">Contract Update</span>
+                        <h3>Barcelona Secures Long-Term Future for Yamal</h3>
+                        <p>Official confirmation arrives as Barcelona extends the youngster's contract with a record-setting release clause.</p>
+                        <span class="news-date">Nov 25, 2026</span>
+                    </div>
+                </article>
+
+            </div>
+          </section>
+
+          <!-- SECTION 2: ABOUT -->
+           <section class="page-section alt-bg">
+            <h2 class="section-title">ABOUT THIS SITE</h2>
+            <div class="about-card">
+                <p>
+                    Welcome to <strong id="gallery">The Final Whistle</strong>, your premier destination dedicated to tracking the unprecedented rise of <strong>Lamine Yamal</strong>. From breaking through La Masia to setting global football records, we bring fan-focused reporting, tactical match breakdowns, and exclusive photo galleries celebrating one of football's brightest talents.
+                </p>
+            </div>
+           </section>
+           
+           <!-- SECTION 3: GALLERY -->
+            <section class="page-section">
+                <h2 class="section-title">PHOTO GALLERY</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="./src/lagallery-1.jpg" alt="Lagallery 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./src/lagallery-2.jpg" alt="Lagallery 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./src/lagallery-3.jpg" alt="Lagallery 3">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./src/lagallery-4.jpg" alt="Lagallery 4">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./src/lagallery-5.jpg" alt="Lagallery 5">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="./src/lagallery-6.jpg" alt="Lagallery 6">
+                    </div>
+                    </div>
+                    <!-- MORE BUTTON -->
+                     <div class="gallery-btn-wrapper">
+                        <a href="https://www.gettyimages.com/photos/lamine-yamal" target="_blank" rel="noopener noreferrer" class="more-gallery-btn">
+                            MORE...
+                        </a>
+                     </div>
+                </div>
+            </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>THE FINAL WHISTLE</h3>
+                <p>Your home for football news, match analysis, and the biggest moments in the game.</p>
+            </div>
+            <div class="footer-links">
+                <h4>SECTIONS</h4>
+                <a href="#news">News</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+            </div>
+            <div class="footer-links">
+                <h4>FOLLOW</h4>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">Youtube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Final Whistle. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src=script.js></script>
+</body>
+</html>
